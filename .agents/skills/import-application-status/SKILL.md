@@ -84,12 +84,13 @@ M/D             ← 公表日
 {
   "horse_name": "ジェイウォークの25",
   "total_applications": 209,
-  "priority_tickets": 93,
+  "priority_tickets": 0,
   "mother_general_count": 0,
   "top_priority_count": 93
 }
 ```
-→ `priority_tickets` と `top_priority_count` に同じ値（2列目）を入れ、`mother_general_count` は 0。
+→ 2列目は `top_priority_count` だけに入れ、`priority_tickets` と `mother_general_count` は 0。
+`priority_tickets` は「母馬優先と最優先を両方使った票」で、`top_priority_count`（母馬優先なしの最優先票）とは別の票を数えている。両方に同じ値を入れると最優先票が二重に数えられ、倍率が過大になる。
 
 馬名の `の25`/`の2025` 表記ゆれはツール側で自動解決されるので、公表テキストそのままでよい。
 
