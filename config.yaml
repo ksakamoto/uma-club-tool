@@ -99,7 +99,7 @@ mechanical_judgment:
 clubs:
   carrot:
     name: キャロットクラブ
-    priority_quota: 200       # 優先枠口数（母馬優先+最優先）
+    priority_quota: 200       # 母馬優先枠の口数（母馬優先+最優先 → 母馬優先（一般） の順に割り当て）
     total_quota: 400          # 総募集口数
     member_growth_rate: 0.01  # 会員増加率（年次補正用）
 
