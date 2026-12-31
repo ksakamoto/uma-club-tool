@@ -14,8 +14,8 @@ Claudeが公表テキストをパースした結果をJSONで受け取り、DB�
 --dataのJSONフィールド:
     horse_name            馬名（必須）
     total_applications    総申込数
-    priority_tickets      母馬優先＋最優先票数
-    mother_general_count  母馬優先（一般）数
+    priority_tickets      母馬優先＋最優先票数（母馬優先非対象馬は 0。最優先数を入れると二重計上になる）
+    mother_general_count  母馬優先（一般）数（母馬優先非対象馬は 0）
     top_priority_count    最優先数
     priority_quota        優先枠口数（省略時: config.yaml の clubs.carrot.priority_quota, デフォルト200）
     total_quota           総募集口数（省略時: config.yaml の clubs.carrot.total_quota, デフォルト400）
